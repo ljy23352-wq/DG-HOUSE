@@ -1,0 +1,15 @@
+DG HOUSE homepage — media credits
+
+Video / stills
+- daegu_walk_promo.mp4 — "Daegu on foot", 5 spots, 18s. Built with ffmpeg (see build_walk_promo.sh).
+- dg_house_promo_v2.mp4 / dg_house_promo_web.mp4 / promo.js — house film (see build_promo_v2.sh).
+- bgm.mp3 — AI-generated instrumental bed (boutique-lobby piano/guitar), 96s loop.
+- Kim Kwang-seok Street still: AI-generated image (no free-licence photograph of the street).
+
+Street photographs (Wikimedia Commons)
+- Dongseong-ro: "Dongseongro on April 10th, 2016" by Choi2451, CC BY-SA 4.0
+- Gyesan Cathedral: "계산성당" by 기여자, CC BY-SA 4.0
+- Suseong Lake: "Suseong Lake on October 13rd, 2019" by Choi2451, CC0
+- Seomun Night Market: "Seomun Night Market, Daegu" by Choi2451, CC BY-SA 3.0
+- Apsan view: "Apsan" by USAG Daegu (Pfc. Shim, Ji-sung), public domain
+Licences: https://creativecommons.org/licenses/by-sa/4.0/ , https://creativecommons.org/licenses/by-sa/3.0/
