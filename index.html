@@ -296,9 +296,18 @@ section.alt{background:var(--paper-2)}
 .btn.primary:hover{background:var(--accent);color:#fff}
 .btn.kakao{background:#FEE500;color:#191919}
 .btn.kakao:hover{background:#FDD800;color:#191919}
+.btn.wa{background:#25D366;color:#08331c}
+.btn.wa:hover{background:#1FBE5B;color:#08331c}
+.btn.line{background:#06C755;color:#052E16}
+.btn.line:hover{background:#05B54C;color:#052E16}
+.btn.wechat{background:#07C160;color:#042614}
+.btn.wechat:hover{background:#06AD56;color:#042614}
 .btn.ghost{background:transparent;border-color:var(--line);color:var(--ink)}
 .btn.ghost:hover{border-color:var(--accent-2);color:var(--accent)}
 .btn + .btn{margin-top:8px}
+.send-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.send-grid .btn{margin-top:0;padding:13px 10px;font-size:13.5px;line-height:1.35;text-align:center}
+.send-grid .btn.span2{grid-column:1/-1;font-size:14.5px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .chip{
   display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border-radius:999px;
@@ -343,6 +352,7 @@ section.alt{background:var(--paper-2)}
 .field textarea{resize:vertical;min-height:64px}
 .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent-2);outline-offset:1px;border-color:var(--accent-2)}
 .field input::placeholder,.field textarea::placeholder{color:var(--ink-3);opacity:1}
+.field input.bk-err{border-color:#D9534F;box-shadow:0 0 0 3px rgba(217,83,79,.16)}
 .calc{margin-top:16px;padding:14px 14px 12px;border-radius:12px;background:var(--paper-2);border:1px solid var(--line)}
 .calc-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .calc-nights{font-size:12px;font-weight:600;color:var(--accent)}
@@ -371,8 +381,8 @@ section.alt{background:var(--paper-2)}
   max-height:220px;overflow:auto;
 }
 .copy-status{min-height:16px;margin-top:4px;font-size:11.5px;color:var(--accent)}
-.kakao-hint{display:none;margin:6px 0 0;font-size:11.5px;line-height:1.5;color:var(--accent)}
-html[data-lang="ko"] .kakao-hint{display:block}
+.send-hint{display:block;margin:8px 0 0;font-size:11.5px;line-height:1.5;color:var(--ink-2)}
+.send-hint.on{color:var(--accent);font-weight:700}
 .send-kicker{display:block;margin-top:16px}
 .pay{margin-top:14px;padding:14px;border-radius:12px;background:var(--paper-2);border:1px solid var(--line)}
 .pay .lbl{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:6px}
@@ -736,15 +746,32 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
             </div>
 
             <div class="kicker send-kicker" data-i18n="bk_send_t">Send your booking request</div>
-            <a class="btn primary" data-only-lang="en" data-bk-wa href="https://wa.me/821051445194?text=Hello%20DG%20HOUSE%2C%20I%27d%20like%20to%20book%20direct.">Send on WhatsApp</a>
-            <a class="btn primary" data-only-lang="zh" data-bk-wa href="https://wa.me/821051445194?text=%E6%82%A8%E5%A5%BD%EF%BC%8CDG%20HOUSE%EF%BC%8C%E6%88%91%E6%83%B3%E7%9B%B4%E6%8E%A5%E9%A0%90%E8%A8%82%E3%80%82">用 WhatsApp 傳送</a>
-            <a class="btn primary" data-only-lang="ja" data-bk-wa href="https://wa.me/821051445194?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81DG%20HOUSE%E3%81%AE%E7%9B%B4%E6%8E%A5%E4%BA%88%E7%B4%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%BE%E3%81%99%E3%80%82">WhatsApp で送信</a>
-            <a class="btn primary kakao" data-only-lang="ko" data-bk-kakao href="https://qr.kakao.com/talk/iy7hLSwaeuU2wp1.UauhjsncqlQ-">💬 카카오톡으로 보내기</a>
-            <a class="btn ghost" data-only-lang="en" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20Direct%20Booking%20Request&amp;body=Hello%20DG%20HOUSE%2C%20I%27d%20like%20to%20book%20direct.">Send by email</a>
-            <a class="btn ghost" data-only-lang="zh" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20%E7%9B%B4%E6%8E%A5%E9%A0%90%E8%A8%82%E7%94%B3%E8%AB%8B&amp;body=%E6%82%A8%E5%A5%BD%EF%BC%8CDG%20HOUSE%EF%BC%8C%E6%88%91%E6%83%B3%E7%9B%B4%E6%8E%A5%E9%A0%90%E8%A8%82%E3%80%82">用電子郵件傳送</a>
-            <a class="btn ghost" data-only-lang="ja" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20%E7%9B%B4%E6%8E%A5%E4%BA%88%E7%B4%84%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88&amp;body=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81DG%20HOUSE%E3%81%AE%E7%9B%B4%E6%8E%A5%E4%BA%88%E7%B4%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%BE%E3%81%99%E3%80%82">メールで送信</a>
-            <a class="btn ghost" data-only-lang="ko" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20%EC%98%88%EC%95%BD%20%EC%8B%A0%EC%B2%AD&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20DG%20HOUSE%20%EC%98%88%EC%95%BD%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.">이메일로 보내기</a>
-            <p class="kakao-hint" id="bkKakaoHint" role="status" aria-live="polite">예약 요약이 복사되면 카카오톡에 그대로 붙여넣어 보내 주세요.</p>
+            <div class="send-grid">
+              <a class="btn kakao span2" data-only-lang="ko" data-bk-kakao href="https://qr.kakao.com/talk/iy7hLSwaeuU2wp1.UauhjsncqlQ-">💬 카카오톡으로 보내기</a>
+              <a class="btn line" data-only-lang="ko" data-bk-line href="https://line.me/ti/p/j4DlAQ33r1">라인으로 보내기</a>
+              <a class="btn wa" data-only-lang="ko" data-bk-wa href="https://wa.me/821051445194?text=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20DG%20HOUSE%20%EC%98%88%EC%95%BD%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.">왓츠앱으로 보내기</a>
+              <button class="btn wechat" type="button" data-only-lang="ko" data-bk-wechat>위챗(WeChat)</button>
+              <a class="btn ghost" data-only-lang="ko" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20%EC%98%88%EC%95%BD%20%EC%8B%A0%EC%B2%AD&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20DG%20HOUSE%20%EC%98%88%EC%95%BD%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.">이메일로 보내기</a>
+
+              <a class="btn wa span2" data-only-lang="en" data-bk-wa href="https://wa.me/821051445194?text=Hello%20DG%20HOUSE%2C%20I%27d%20like%20to%20book%20direct.">Send on WhatsApp</a>
+              <a class="btn line" data-only-lang="en" data-bk-line href="https://line.me/ti/p/j4DlAQ33r1">LINE</a>
+              <button class="btn wechat" type="button" data-only-lang="en" data-bk-wechat>WeChat</button>
+              <a class="btn kakao" data-only-lang="en" data-bk-kakao href="https://qr.kakao.com/talk/iy7hLSwaeuU2wp1.UauhjsncqlQ-">KakaoTalk</a>
+              <a class="btn ghost" data-only-lang="en" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20Direct%20Booking%20Request&amp;body=Hello%20DG%20HOUSE%2C%20I%27d%20like%20to%20book%20direct.">Send by email</a>
+
+              <a class="btn wa span2" data-only-lang="zh" data-bk-wa href="https://wa.me/821051445194?text=%E6%82%A8%E5%A5%BD%EF%BC%8CDG%20HOUSE%EF%BC%8C%E6%88%91%E6%83%B3%E7%9B%B4%E6%8E%A5%E9%A0%90%E8%A8%82%E3%80%82">用 WhatsApp 傳送</a>
+              <a class="btn line" data-only-lang="zh" data-bk-line href="https://line.me/ti/p/j4DlAQ33r1">LINE</a>
+              <button class="btn wechat" type="button" data-only-lang="zh" data-bk-wechat>WeChat 微信</button>
+              <a class="btn kakao" data-only-lang="zh" data-bk-kakao href="https://qr.kakao.com/talk/iy7hLSwaeuU2wp1.UauhjsncqlQ-">KakaoTalk</a>
+              <a class="btn ghost" data-only-lang="zh" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20%E7%9B%B4%E6%8E%A5%E9%A0%90%E8%A8%82%E7%94%B3%E8%AB%8B&amp;body=%E6%82%A8%E5%A5%BD%EF%BC%8CDG%20HOUSE%EF%BC%8C%E6%88%91%E6%83%B3%E7%9B%B4%E6%8E%A5%E9%A0%90%E8%A8%82%E3%80%82">用電子郵件傳送</a>
+
+              <a class="btn wa span2" data-only-lang="ja" data-bk-wa href="https://wa.me/821051445194?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81DG%20HOUSE%E3%81%AE%E7%9B%B4%E6%8E%A5%E4%BA%88%E7%B4%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%BE%E3%81%99%E3%80%82">WhatsApp で送信</a>
+              <a class="btn line" data-only-lang="ja" data-bk-line href="https://line.me/ti/p/j4DlAQ33r1">LINE</a>
+              <button class="btn wechat" type="button" data-only-lang="ja" data-bk-wechat>WeChat</button>
+              <a class="btn kakao" data-only-lang="ja" data-bk-kakao href="https://qr.kakao.com/talk/iy7hLSwaeuU2wp1.UauhjsncqlQ-">KakaoTalk</a>
+              <a class="btn ghost" data-only-lang="ja" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20%E7%9B%B4%E6%8E%A5%E4%BA%88%E7%B4%84%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88&amp;body=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81DG%20HOUSE%E3%81%AE%E7%9B%B4%E6%8E%A5%E4%BA%88%E7%B4%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%BE%E3%81%99%E3%80%82">メールで送信</a>
+            </div>
+            <p class="send-hint" id="bkSendToast" role="status" aria-live="polite" data-i18n="bk_send_hint">Tap a messenger button — your booking details are copied so you can paste and send.</p>
           </form>
         </div>
 
@@ -950,6 +977,8 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       bk_wa: "Send on WhatsApp",
       bk_mail: "Send by email",
       bk_send_t: "Send your booking request",
+      bk_send_hint: "Tap a messenger button — your booking details are copied so you can paste and send.",
+      bk_send_copied: "Booking details copied! Paste them into the messenger that opened.",
       mail_subject: "DG HOUSE Direct Booking Request",
       sum_title: "[DG HOUSE direct booking request]",
       sum_contact: "Contact",
@@ -1073,6 +1102,8 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       bk_wa: "用 WhatsApp 傳送",
       bk_mail: "用電子郵件傳送",
       bk_send_t: "傳送預訂需求",
+      bk_send_hint: "按下按鈕後，預訂資料會自動複製，貼到開啟的聊天視窗即可送出。",
+      bk_send_copied: "預訂資料已複製！請貼到開啟的聊天視窗送出。",
       mail_subject: "DG HOUSE 直接預訂申請",
       sum_title: "[DG HOUSE 直接預訂申請]",
       sum_contact: "聯絡方式",
@@ -1196,6 +1227,8 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       bk_wa: "WhatsApp で送信",
       bk_mail: "メールで送信",
       bk_send_t: "予約リクエストを送る",
+      bk_send_hint: "ボタンを押すと予約内容がコピーされます。開いたメッセージアプリに貼り付けて送信してください。",
+      bk_send_copied: "予約内容をコピーしました！開いたメッセージアプリに貼り付けて送信してください。",
       mail_subject: "DG HOUSE 直接予約リクエスト",
       sum_title: "[DG HOUSE 直接予約リクエスト]",
       sum_contact: "連絡先",
@@ -1319,6 +1352,8 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       bk_wa: "WhatsApp으로 보내기",
       bk_mail: "이메일로 보내기",
       bk_send_t: "예약 문의 보내기",
+      bk_send_hint: "버튼을 누르면 예약 정보가 복사되며, 열린 메신저에 그대로 붙여넣어 보내면 됩니다.",
+      bk_send_copied: "예약 정보가 복사되었어요! 열린 메신저에 붙여넣어 보내주세요",
       mail_subject: "DG HOUSE 예약 신청",
       sum_title: "[DG HOUSE 예약 신청]",
       sum_contact: "연락처",
@@ -1678,7 +1713,8 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
   var bkTotalLbl = document.getElementById("bkTotalLbl");
   var bkCalcNights = document.getElementById("bkCalcNights");
   var bkCopyStatus = document.getElementById("bkCopyStatus");
-  var bkKakaoHint = document.getElementById("bkKakaoHint");
+  var bkSendToast = document.getElementById("bkSendToast");
+  var bkToastTimer = null;
   var acctStatus = document.getElementById("acctStatus");
   var acctText = document.getElementById("acctText");
   var bkCopyTimer = null;
@@ -1779,6 +1815,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       if(bkCalcNights) bkCalcNights.textContent = "";
     } else {
       if(bkHint){ bkHint.style.display = "none"; bkHint.classList.remove("warn"); }
+      if(bkIn) bkIn.classList.remove("bk-err");
       if(bkTotalRow) bkTotalRow.style.display = "flex";
       var wd = BK_WD[state.lang] || BK_WD.en;
       for(var i = 0; i < c.rows.length; i++){
@@ -1851,7 +1888,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
     }
   }
 
-  function bkCopyForKakao(text){
+  function bkCopySend(text){
     var ok = false;
     try{
       var ta = document.createElement("textarea");
@@ -1869,6 +1906,17 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       try{ navigator.clipboard.writeText(text); }catch(e2){}
     }
     return ok;
+  }
+
+  function bkShowSendToast(text, ok){
+    if(!bkSendToast) return;
+    bkSendToast.textContent = text;
+    bkSendToast.classList.toggle("on", !!ok);
+    clearTimeout(bkToastTimer);
+    bkToastTimer = setTimeout(function(){
+      bkSendToast.textContent = t("bk_send_hint");
+      bkSendToast.classList.remove("on");
+    }, 6000);
   }
 
   if(bkForm){
@@ -1891,35 +1939,39 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       bkCopyText("신한은행 110-425-528003 이재용", acctStatus, t("copied"), t("copy_fail"), acctText);
     });
 
-    var sendLinks = document.querySelectorAll("[data-bk-wa],[data-bk-mail],[data-bk-kakao]");
+    var sendLinks = document.querySelectorAll("[data-bk-wa],[data-bk-mail],[data-bk-kakao],[data-bk-line],[data-bk-wechat]");
     for(var sl = 0; sl < sendLinks.length; sl++){
       sendLinks[sl].addEventListener("click", function(e){
         var c = bkCompute();
         if(!c.ok){
-          e.preventDefault();
+          if(this.tagName === "A") e.preventDefault();
           if(bkHint){
             bkHint.style.display = "";
             bkHint.classList.add("warn");
-            try{ bkHint.scrollIntoView({ block: "center", behavior: "smooth" }); }catch(err){}
           }
-          if(bkIn){ try{ bkIn.focus(); }catch(err2){} }
+          if(bkIn){
+            bkIn.classList.add("bk-err");
+            try{ bkIn.focus(); }catch(err2){}
+            try{ bkIn.scrollIntoView({ block: "center", behavior: "smooth" }); }catch(err){}
+          }
         }
       });
     }
 
-    var bkKakaoBtn = document.querySelector("[data-bk-kakao]");
-    if(bkKakaoBtn) bkKakaoBtn.addEventListener("click", function(){
-      var c = bkCompute();
-      if(!c.ok) return;
-      bkCopyForKakao(bkSummary ? bkSummary.textContent : bkBuildSummary(c));
-      if(bkKakaoHint){
-        bkKakaoHint.textContent = "예약 요약이 복사되었습니다 — 카카오톡에 붙여넣어 보내세요.";
-        clearTimeout(bkCopyTimer);
-        bkCopyTimer = setTimeout(function(){
-          bkKakaoHint.textContent = "예약 요약이 복사되면 카카오톡에 그대로 붙여넣어 보내 주세요.";
-        }, 6000);
-      }
-    });
+    var msgLinks = document.querySelectorAll("[data-bk-wa],[data-bk-kakao],[data-bk-line],[data-bk-wechat]");
+    for(var ml = 0; ml < msgLinks.length; ml++){
+      msgLinks[ml].addEventListener("click", function(e){
+        var c = bkCompute();
+        if(!c.ok) return;
+        var text = bkSummary ? bkSummary.textContent : bkBuildSummary(c);
+        var copied = bkCopySend(text);
+        bkShowSendToast(copied ? t("bk_send_copied") : t("bk_copy_fail"), copied);
+        if(this.hasAttribute("data-bk-wechat")){
+          if(e && e.preventDefault) e.preventDefault();
+          openWx();
+        }
+      });
+    }
     bkRender();
   }
 
