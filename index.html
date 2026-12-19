@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>🏠 DG HOUSE · Daegu</title>
-<meta name="description" content="DG HOUSE — 대구 반월당역 1분 고층 복층 게스트하우스. 퀸베드 2개, 동성로 도보, 익스피디아 9.2점. Daegu Boutique Duplex Stay.">
+<meta name="description" content="DG HOUSE — 대구 반월당역 1분 고층 복층 게스트하우스. 퀸베드 2개, 동성로 도보. 수수료 없는 직접 예약 — 실시간 요금 계산, 메신저·이메일 예약. Daegu Boutique Duplex Stay.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="🏠 DG HOUSE · Daegu (대구 반월당 복층 숙소)">
-<meta property="og:description" content="반월당역 1분, 고층 시티뷰 복층 스위트. 퀸베드 2개·세탁기·주방 완비. 익스피디아 9.2점 · 직접 예약/익스피디아 예약">
+<meta property="og:description" content="반월당역 1분, 고층 시티뷰 복층 스위트. 퀸베드 2개·세탁기·주방 완비. 수수료 없는 직접 예약 — 날짜·인원만 고르면 요금이 바로 계산됩니다. 2인 평일 60,000원·금 100,000원·토 150,000원.">
 <meta property="og:url" content="https://ljy23352-wq.github.io/DG-HOUSE/">
 <meta property="og:image" content="https://ljy23352-wq.github.io/DG-HOUSE/images/1.jpg">
 <meta property="og:image:width" content="1200">
@@ -323,6 +323,61 @@ section.alt{background:var(--paper-2)}
 .hours dd{margin:0;font-weight:600}
 .tip{margin-top:12px;font-size:12px;color:var(--ink-3);line-height:1.6}
 
+/* ---------- direct booking form ---------- */
+.bk-form{margin-top:14px}
+.bk-row{display:grid;grid-template-columns:1fr;gap:0 10px}
+.field{display:block;margin-top:10px;min-width:0}
+.field > span{display:block;font-size:11.5px;letter-spacing:.05em;color:var(--ink-2);margin-bottom:5px;font-weight:600}
+.field input,.field select,.field textarea{
+  display:block;width:100%;min-width:0;padding:11px 12px;border-radius:10px;border:1px solid var(--line);
+  background:var(--paper);color:var(--ink);font:inherit;font-size:14px;line-height:1.4;
+  -webkit-appearance:none;appearance:none;
+}
+.field select{
+  background-image:linear-gradient(45deg,transparent 50%,var(--ink-3) 50%),linear-gradient(135deg,var(--ink-3) 50%,transparent 50%);
+  background-position:calc(100% - 17px) 50%,calc(100% - 12px) 50%;
+  background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:32px;
+}
+.field textarea{resize:vertical;min-height:64px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent-2);outline-offset:1px;border-color:var(--accent-2)}
+.field input::placeholder,.field textarea::placeholder{color:var(--ink-3);opacity:1}
+.calc{margin-top:16px;padding:14px 14px 12px;border-radius:12px;background:var(--paper-2);border:1px solid var(--line)}
+.calc-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.calc-nights{font-size:12px;font-weight:600;color:var(--accent)}
+.calc-hint{margin-top:8px;font-size:12.5px;color:var(--ink-2)}
+.calc-hint.warn{color:var(--accent);font-weight:600}
+.calc-rows{margin-top:6px}
+.calc-row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed color-mix(in srgb,var(--line) 80%,transparent);font-size:13px}
+.calc-row span:first-child{color:var(--ink-2)}
+.calc-row span:last-child{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.calc-extra span:first-child{color:var(--accent)}
+.calc-total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:10px;margin-top:2px;font-size:14px;font-weight:600}
+.calc-total b{font-family:var(--serif);font-size:21px;font-weight:400;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.calc-note{margin-top:6px;font-size:11px;color:var(--ink-3);line-height:1.5}
+.sum-wrap{margin-top:14px}
+.sum-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.copy-btn{
+  border:1px solid var(--line);background:var(--paper-2);color:var(--ink);
+  font-size:11.5px;padding:6px 10px;border-radius:999px;line-height:1.2;
+}
+.copy-btn:hover{border-color:var(--accent-2);color:var(--accent)}
+.copy-btn:active{opacity:.6}
+.summary{
+  margin:8px 0 0;padding:12px 13px;border-radius:10px;border:1px solid var(--line);
+  background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:12.5px;line-height:1.6;
+  white-space:pre-wrap;word-break:break-word;-webkit-user-select:text;user-select:text;
+  max-height:220px;overflow:auto;
+}
+.copy-status{min-height:16px;margin-top:4px;font-size:11.5px;color:var(--accent)}
+.send-kicker{display:block;margin-top:16px}
+.pay{margin-top:14px;padding:14px;border-radius:12px;background:var(--paper-2);border:1px solid var(--line)}
+.pay .lbl{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:6px}
+.pay-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.pay-acct{font-size:13.5px;line-height:1.5;-webkit-user-select:text;user-select:text}
+.pay-acct b{font-size:14.5px;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.pay-note{margin-top:6px;font-size:11.5px;color:var(--ink-3);line-height:1.55}
+@media (min-width:480px){ .bk-row{grid-template-columns:1fr 1fr} }
+
 /* ---------- footer ---------- */
 footer{
   padding:34px 20px calc(30px + env(safe-area-inset-bottom));
@@ -487,7 +542,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       <div class="rating">
         <span class="star">★</span>
         <span><b>9.2</b> / 10</span>
-        <span data-i18n="hero_rating">Wonderful · 240+ Expedia reviews</span>
+        <span data-i18n="hero_rating">Wonderful · 240+ guest reviews</span>
       </div>
       <div class="badges">
         <span class="badge" data-i18n="badge_station">1 min · Banwoldang Stn. Exit 21</span>
@@ -607,29 +662,85 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
         <div class="eyebrow" data-i18n="book_eyebrow">Reserve</div>
         <h2 data-i18n="book_title">Book your stay</h2>
         <div class="rule"></div>
-        <p data-i18n="book_sum">Instant confirmation on Expedia, or message us directly — KakaoTalk, LINE, WhatsApp and WeChat all reach the owner.</p>
+        <p data-i18n="book_sum">Book direct with no booking fees — choose your dates and guests to see the price instantly, then send your booking request by WhatsApp, email, KakaoTalk, LINE or WeChat.</p>
       </div>
 
       <div class="book-grid">
-        <div class="panel rv">
-          <!-- EXPEDIA BOOKING TEMPORARILY HIDDEN (2026-12-17, Expedia case 161351866 — remove this comment to restore).
-          <div class="kicker" data-i18n="exp_kicker">Instant booking</div>
-          <h3 data-i18n="exp_t">Book on Expedia</h3>
-          <p class="d" data-i18n="exp_d">240+ guest reviews · ★ 9.2 / 10 Wonderful. Confirmation is immediate.</p>
-          <a class="btn primary" data-only-lang="en" href="https://www.expedia.com/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=1&amp;langid=1033">Open DG HOUSE on Expedia</a>
-          <a class="btn primary" data-only-lang="zh" href="https://www.expedia.com.hk/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=18&amp;langid=3076">在 Expedia 開啟 DG HOUSE</a>
-          <a class="btn primary" data-only-lang="ja" href="https://www.expedia.co.jp/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=28&amp;langid=1041">ExpediaでDG HOUSEを開く</a>
-          <a class="btn primary" data-only-lang="ko" href="https://www.expedia.co.kr/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=16&amp;langid=1042">익스피디아에서 DG HOUSE 열기</a>
-          -->
+        <div class="panel rv" id="bookingPanel">
+          <div class="kicker" data-i18n="bk_kicker">Direct booking</div>
+          <h3 data-i18n="bk_form_t">Reserve direct — no booking fees</h3>
 
-          <a class="btn ghost" data-only-lang="en" href="https://maps.google.com/?cid=1593058084845983780&amp;hl=en">Find us on the map</a>
-          <a class="btn ghost" data-only-lang="zh" href="https://maps.google.com/?cid=1593058084845983780&amp;hl=zh-TW">在地圖上看位置</a>
-          <a class="btn ghost" data-only-lang="ja" href="https://maps.google.com/?cid=1593058084845983780&amp;hl=ja">地図で見る</a>
-          <a class="btn ghost" data-only-lang="ko" href="https://maps.google.com/?cid=1593058084845983780&amp;hl=ko">지도에서 보기</a>
-          <div class="addr">
-            <span class="lbl" data-i18n="addr_lbl">Address</span>
-            <span data-i18n="addr_val">Clasia, Daegu Medisquare, 2094 Dalgubeol-daero, Jung-gu, Daegu, Korea</span>
-          </div>
+          <form id="bookingForm" class="bk-form" novalidate>
+            <div class="bk-row">
+              <label class="field">
+                <span data-i18n="bk_ci">Check-in</span>
+                <input type="date" id="bkCheckin" name="checkin" autocomplete="off">
+              </label>
+              <label class="field">
+                <span data-i18n="bk_co">Check-out</span>
+                <input type="date" id="bkCheckout" name="checkout" autocomplete="off">
+              </label>
+            </div>
+            <div class="bk-row">
+              <label class="field">
+                <span data-i18n="bk_guests">Guests</span>
+                <select id="bkGuests" name="guests">
+                  <option value="1">1 guest</option>
+                  <option value="2" selected>2 guests</option>
+                  <option value="3">3 guests</option>
+                  <option value="4">4 guests</option>
+                  <option value="5">5 guests</option>
+                  <option value="6">6 guests</option>
+                </select>
+              </label>
+              <label class="field">
+                <span data-i18n="bk_name">Guest name</span>
+                <input type="text" id="bkName" name="name" maxlength="60" data-i18n-ph="bk_name_ph" placeholder="Your name" autocomplete="name">
+              </label>
+            </div>
+            <label class="field">
+              <span data-i18n="bk_contact">Contact (phone / KakaoTalk / LINE / WhatsApp / email)</span>
+              <input type="text" id="bkContact" name="contact" maxlength="80" data-i18n-ph="bk_contact_ph" placeholder="Phone, KakaoTalk ID, email…" autocomplete="tel">
+            </label>
+            <label class="field">
+              <span data-i18n="bk_notes">Special requests (optional)</span>
+              <textarea id="bkNotes" name="notes" rows="2" maxlength="300" data-i18n-ph="bk_notes_ph" placeholder="e.g. parking, luggage storage, late check-in"></textarea>
+            </label>
+
+            <div class="calc" id="bkCalc" aria-live="polite">
+              <div class="calc-head">
+                <span class="kicker" data-i18n="bk_calc_lbl">Rate estimate</span>
+                <span class="calc-nights" id="bkCalcNights"></span>
+              </div>
+              <p class="calc-hint" id="bkCalcHint" data-i18n="bk_calc_hint">Select check-in and check-out dates to see the estimated price.</p>
+              <div class="calc-rows" id="bkBreakdown"></div>
+              <div class="calc-total" id="bkTotalRow" style="display:none">
+                <span id="bkTotalLbl" data-i18n="bk_total">Estimated total</span>
+                <b id="bkTotal">—</b>
+              </div>
+              <p class="calc-note" data-i18n="bk_rate_note">2 guests: Sun–Thu 60,000 · Fri 100,000 · Sat 150,000 KRW / night. From the 3rd guest +30,000 KRW per guest per night (up to 6 guests).</p>
+              <p class="calc-note" data-i18n="bk_peak_note">Peak dates and public holidays may differ — we'll confirm individually.</p>
+            </div>
+
+            <div class="sum-wrap">
+              <div class="sum-head">
+                <span class="kicker" data-i18n="bk_sum_lbl">Booking summary (live preview)</span>
+                <button type="button" class="copy-btn" id="bkCopy" data-i18n="bk_copy">Copy booking summary</button>
+              </div>
+              <pre class="summary" id="bkSummary" tabindex="0"></pre>
+              <div class="copy-status" id="bkCopyStatus" role="status" aria-live="polite"></div>
+            </div>
+
+            <div class="kicker send-kicker" data-i18n="bk_send_t">Send your booking request</div>
+            <a class="btn primary" data-only-lang="en" data-bk-wa href="https://wa.me/821051445194?text=Hello%20DG%20HOUSE%2C%20I%27d%20like%20to%20book%20direct.">Send on WhatsApp</a>
+            <a class="btn primary" data-only-lang="zh" data-bk-wa href="https://wa.me/821051445194?text=%E6%82%A8%E5%A5%BD%EF%BC%8CDG%20HOUSE%EF%BC%8C%E6%88%91%E6%83%B3%E7%9B%B4%E6%8E%A5%E9%A0%90%E8%A8%82%E3%80%82">用 WhatsApp 傳送</a>
+            <a class="btn primary" data-only-lang="ja" data-bk-wa href="https://wa.me/821051445194?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81DG%20HOUSE%E3%81%AE%E7%9B%B4%E6%8E%A5%E4%BA%88%E7%B4%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%BE%E3%81%99%E3%80%82">WhatsApp で送信</a>
+            <a class="btn primary" data-only-lang="ko" data-bk-wa href="https://wa.me/821051445194?text=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20DG%20HOUSE%20%EC%A7%81%EC%A0%91%20%EC%98%88%EC%95%BD%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.">WhatsApp으로 보내기</a>
+            <a class="btn ghost" data-only-lang="en" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20Direct%20Booking%20Request&amp;body=Hello%20DG%20HOUSE%2C%20I%27d%20like%20to%20book%20direct.">Send by email</a>
+            <a class="btn ghost" data-only-lang="zh" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20%E7%9B%B4%E6%8E%A5%E9%A0%90%E8%A8%82%E7%94%B3%E8%AB%8B&amp;body=%E6%82%A8%E5%A5%BD%EF%BC%8CDG%20HOUSE%EF%BC%8C%E6%88%91%E6%83%B3%E7%9B%B4%E6%8E%A5%E9%A0%90%E8%A8%82%E3%80%82">用電子郵件傳送</a>
+            <a class="btn ghost" data-only-lang="ja" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20%E7%9B%B4%E6%8E%A5%E4%BA%88%E7%B4%84%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88&amp;body=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81DG%20HOUSE%E3%81%AE%E7%9B%B4%E6%8E%A5%E4%BA%88%E7%B4%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%BE%E3%81%99%E3%80%82">メールで送信</a>
+            <a class="btn ghost" data-only-lang="ko" data-bk-mail href="mailto:ljy2335@naver.com?subject=DG%20HOUSE%20%EC%A7%81%EC%A0%91%20%EC%98%88%EC%95%BD%20%EC%8B%A0%EC%B2%AD&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20DG%20HOUSE%20%EC%A7%81%EC%A0%91%20%EC%98%88%EC%95%BD%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.">이메일로 보내기</a>
+          </form>
         </div>
 
         <div class="panel rv">
@@ -655,11 +766,33 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
             </button>
           </div>
 
+          <div class="pay">
+            <span class="lbl" data-i18n="pay_lbl">Payment</span>
+            <div class="pay-row">
+              <div class="pay-acct" id="acctText">
+                <span data-i18n="pay_bank">Shinhan Bank</span> <b>110-425-528003</b>
+                <span data-i18n="pay_holder">Holder: 이재용</span>
+              </div>
+              <button class="copy-btn" id="acctCopy" type="button" data-i18n="copy">Copy</button>
+            </div>
+            <div class="copy-status" id="acctStatus" role="status" aria-live="polite"></div>
+            <p class="pay-note" data-i18n="pay_note">Once we confirm availability, transfer to the account above or pay via KakaoPay. We'll send your room and door code.</p>
+          </div>
+
           <dl class="hours">
             <div><dt data-i18n="ci_lbl">Check-in</dt><dd data-i18n="ci_val">15:00 – 24:00</dd></div>
             <div><dt data-i18n="co_lbl">Check-out</dt><dd data-i18n="co_val">11:00</dd></div>
           </dl>
           <p class="tip" data-i18n="tip_checkin">Self check-in — the door code arrives by message on your arrival day. Late arrivals until midnight are fine.</p>
+
+          <a class="btn ghost" data-only-lang="en" href="https://maps.google.com/?cid=1593058084845983780&amp;hl=en">Find us on the map</a>
+          <a class="btn ghost" data-only-lang="zh" href="https://maps.google.com/?cid=1593058084845983780&amp;hl=zh-TW">在地圖上看位置</a>
+          <a class="btn ghost" data-only-lang="ja" href="https://maps.google.com/?cid=1593058084845983780&amp;hl=ja">地図で見る</a>
+          <a class="btn ghost" data-only-lang="ko" href="https://maps.google.com/?cid=1593058084845983780&amp;hl=ko">지도에서 보기</a>
+          <div class="addr">
+            <span class="lbl" data-i18n="addr_lbl">Address</span>
+            <span data-i18n="addr_val">Clasia, Daegu Medisquare, 2094 Dalgubeol-daero, Jung-gu, Daegu, Korea</span>
+          </div>
         </div>
       </div>
     </div>
@@ -673,12 +806,10 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
 </footer>
 
 <div class="cta" id="ctaBar">
-  <!-- EXPEDIA BOOKING TEMPORARILY HIDDEN (2026-12-17, Expedia case 161351866 — remove this comment to restore).
-  <a class="a1" data-only-lang="en" href="https://www.expedia.com/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=1&amp;langid=1033">Book</a>
-  <a class="a1" data-only-lang="zh" href="https://www.expedia.com.hk/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=18&amp;langid=3076">預訂</a>
-  <a class="a1" data-only-lang="ja" href="https://www.expedia.co.jp/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=28&amp;langid=1041">予約する</a>
-  <a class="a1" data-only-lang="ko" href="https://www.expedia.co.kr/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=16&amp;langid=1042">예약</a>
-  -->
+  <a class="a1" data-only-lang="en" href="#book">Book Direct</a>
+  <a class="a1" data-only-lang="zh" href="#book">直接預訂</a>
+  <a class="a1" data-only-lang="ja" href="#book">直接予約</a>
+  <a class="a1" data-only-lang="ko" href="#book">직접 예약</a>
   <a class="a2" data-only-lang="en" href="https://wa.me/821051445194?s=p">WhatsApp</a>
   <a class="a2" data-only-lang="zh" href="https://line.me/ti/p/j4DlAQ33r1">LINE</a>
   <button class="a2" data-only-lang="zh" id="wechatCta" type="button">WeChat 微信</button>
@@ -717,14 +848,6 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
 (function(){
   "use strict";
 
-  /* EXPEDIA BOOKING TEMPORARILY HIDDEN (2026-12-17, Expedia case 161351866 — uncomment to restore).
-  var EXPEDIA = {
-    en: "https://www.expedia.com/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=1&langid=1033",
-    zh: "https://www.expedia.com.hk/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=18&langid=3076",
-    ja: "https://www.expedia.co.jp/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=28&langid=1041",
-    ko: "https://www.expedia.co.kr/Daegu-Hotels-DG-HOUSE.h19687980.Hotel-Information?siteid=16&langid=1042"
-  };
-  */
 
   var MAPS = {
     en: "https://maps.google.com/?cid=1593058084845983780&hl=en",
@@ -737,7 +860,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
     en: {
       hero_eyebrow: "Boutique city stay · Daegu, Korea",
       hero_sub: "A sunlit high-floor duplex — one minute from Banwoldang Station.",
-      hero_rating: "Wonderful · 240+ Expedia reviews",
+      hero_rating: "Wonderful · 240+ guest reviews",
       badge_station: "1 min · Banwoldang Stn. Exit 21",
       badge_duplex: "Duplex · 2 queen beds",
       badge_wifi: "Free Wi-Fi",
@@ -797,11 +920,38 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
 
       book_eyebrow: "Reserve",
       book_title: "Book your stay",
-      book_sum: "Instant confirmation on Expedia, or message us directly — KakaoTalk, LINE, WhatsApp and WeChat all reach the owner.",
-      exp_kicker: "Instant booking",
-      exp_t: "Book on Expedia",
-      exp_d: "240+ guest reviews · ★ 9.2 / 10 Wonderful. Confirmation is immediate.",
-      exp_btn: "Open DG HOUSE on Expedia",
+      book_sum: "Book direct with no booking fees — choose your dates and guests to see the price instantly, then send your booking request by WhatsApp, email, KakaoTalk, LINE or WeChat.",
+      bk_kicker: "Direct booking",
+      bk_form_t: "Reserve direct — no booking fees",
+      bk_ci: "Check-in",
+      bk_co: "Check-out",
+      bk_guests: "Guests",
+      bk_name: "Guest name",
+      bk_name_ph: "Your name",
+      bk_contact: "Contact (phone / KakaoTalk / LINE / WhatsApp / email)",
+      bk_contact_ph: "Phone, KakaoTalk ID, email…",
+      bk_notes: "Special requests (optional)",
+      bk_notes_ph: "e.g. parking, luggage storage, late check-in",
+      bk_calc_lbl: "Rate estimate",
+      bk_calc_hint: "Select check-in and check-out dates to see the estimated price.",
+      bk_rate_note: "2 guests: Sun–Thu 60,000 · Fri 100,000 · Sat 150,000 KRW / night. From the 3rd guest +30,000 KRW per guest per night (up to 6 guests).",
+      bk_peak_note: "Peak dates and public holidays may differ — we'll confirm individually.",
+      bk_extra_row: "Extra guests · {g} × {n}",
+      bk_total: "Estimated total",
+      bk_sum_lbl: "Booking summary (live preview)",
+      bk_copy: "Copy booking summary",
+      bk_copied: "Booking summary copied!",
+      bk_copy_fail: "Long-press the summary to copy it.",
+      bk_wa: "Send on WhatsApp",
+      bk_mail: "Send by email",
+      bk_send_t: "Send your booking request",
+      mail_subject: "DG HOUSE Direct Booking Request",
+      sum_title: "[DG HOUSE direct booking request]",
+      sum_contact: "Contact",
+      pay_lbl: "Payment",
+      pay_bank: "Shinhan Bank",
+      pay_holder: "Holder: 이재용",
+      pay_note: "Once we confirm availability, transfer to the account above or pay via KakaoPay. We'll send your room and door code.",
       map_btn: "Find us on the map",
       addr_lbl: "Address",
       addr_val: "Clasia, Daegu Medisquare, 2094 Dalgubeol-daero, Jung-gu, Daegu, Korea",
@@ -817,6 +967,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       wx_btn: "Open WeChat",
       copy: "Copy",
       copied: "Copied",
+      copy_fail: "Long-press to copy.",
       ci_lbl: "Check-in",
       ci_val: "15:00 – 24:00",
       co_lbl: "Check-out",
@@ -825,14 +976,14 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       foot_line: "A high-floor boutique duplex stay · Jung-gu, Daegu, Korea",
       bgm_on: "Background music on — tap to turn off",
       bgm_off: "Background music off — tap to turn on",
-      cta_book: "Book",
+      cta_book: "Book Direct",
       cta_chat: "Message us"
     },
 
     zh: {
       hero_eyebrow: "精品城市住宿 · 韓國大邱",
       hero_sub: "高樓層陽光灑落的樓中樓 — 距半月堂站步行一分鐘。",
-      hero_rating: "超讚 · Expedia 240+ 則評價",
+      hero_rating: "超讚 · 240+ 則住客評價",
       badge_station: "半月堂站21號出口 步行1分鐘",
       badge_duplex: "樓中樓 · 雙人加大床2張",
       badge_wifi: "免費 Wi-Fi",
@@ -892,11 +1043,38 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
 
       book_eyebrow: "訂房",
       book_title: "預訂住宿",
-      book_sum: "在 Expedia 立即確認，或直接傳訊息給我們——KakaoTalk、LINE、WhatsApp、WeChat 都能找到房東。",
-      exp_kicker: "立即訂房",
-      exp_t: "在 Expedia 預訂",
-      exp_d: "240+則住客評價 · ★ 9.2 / 10 超讚。訂房立即確認。",
-      exp_btn: "在 Expedia 開啟 DG HOUSE",
+      book_sum: "免訂房手續費直接預訂 — 選擇日期與人數即可立即計算房價，並可透過 WhatsApp、電子郵件、KakaoTalk、LINE 或 WeChat 直接傳送預訂需求。",
+      bk_kicker: "直接預訂",
+      bk_form_t: "直接預訂 — 免訂房手續費",
+      bk_ci: "入住日期",
+      bk_co: "退房日期",
+      bk_guests: "入住人數",
+      bk_name: "預訂人姓名",
+      bk_name_ph: "您的姓名",
+      bk_contact: "聯絡方式（電話 / KakaoTalk / LINE / WhatsApp / 電子郵件）",
+      bk_contact_ph: "電話、KakaoTalk ID、電子郵件…",
+      bk_notes: "特殊需求（選填）",
+      bk_notes_ph: "例如：停車、寄放行李、延遲入住",
+      bk_calc_lbl: "房價試算",
+      bk_calc_hint: "選擇入住與退房日期即可顯示預估房價。",
+      bk_rate_note: "2人入住：週日～週四 60,000・週五 100,000・週六 150,000 韓元 / 晚。第3人起每人每晚 +30,000 韓元（最多6人）。",
+      bk_peak_note: "旺季與國定假日房價可能不同，將另行確認。",
+      bk_extra_row: "加人費用 · {g} × {n}",
+      bk_total: "預估總計",
+      bk_sum_lbl: "預訂摘要（即時預覽）",
+      bk_copy: "複製預訂摘要",
+      bk_copied: "已複製預訂摘要！",
+      bk_copy_fail: "請長按上方預訂摘要複製。",
+      bk_wa: "用 WhatsApp 傳送",
+      bk_mail: "用電子郵件傳送",
+      bk_send_t: "傳送預訂需求",
+      mail_subject: "DG HOUSE 直接預訂申請",
+      sum_title: "[DG HOUSE 直接預訂申請]",
+      sum_contact: "聯絡方式",
+      pay_lbl: "付款方式",
+      pay_bank: "新韓銀行",
+      pay_holder: "戶名：이재용",
+      pay_note: "確認有空房後，請將房費轉入上方帳戶或使用 KakaoPay，我們會傳送房間與門鎖密碼。",
       map_btn: "在地圖上看位置",
       addr_lbl: "地址",
       addr_val: "大邱廣域市中區達句伐大路2094 大邱MediSquare Clasia",
@@ -912,6 +1090,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       wx_btn: "在微信中開啟",
       copy: "複製",
       copied: "已複製",
+      copy_fail: "請長按複製。",
       ci_lbl: "入住",
       ci_val: "15:00 – 24:00",
       co_lbl: "退房",
@@ -920,14 +1099,14 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       foot_line: "高樓層精品樓中樓住宿 · 韓國大邱中區",
       bgm_on: "背景音樂開啟 — 點一下可關閉",
       bgm_off: "背景音樂關閉 — 點一下可開啟",
-      cta_book: "訂房",
+      cta_book: "直接預訂",
       cta_chat: "傳訊息"
     },
 
     ja: {
       hero_eyebrow: "ブティック・シティステイ · 韓国 大邱",
       hero_sub: "高層階、光あふれるメゾネット — 半月堂（パンウォルダン）駅から徒歩1分。",
-      hero_rating: "ワンダフル · Expedia 240件以上のレビュー",
+      hero_rating: "ワンダフル · ゲストレビュー240件以上",
       badge_station: "半月堂駅21番出口 徒歩1分",
       badge_duplex: "メゾネット · クイーン2台",
       badge_wifi: "無料Wi-Fi",
@@ -987,11 +1166,38 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
 
       book_eyebrow: "ご予約",
       book_title: "ご予約",
-      book_sum: "Expediaなら即時確定。または直接メッセージを — KakaoTalk、LINE、WhatsApp、WeChat どれでもオーナーにつながります。",
-      exp_kicker: "即時予約",
-      exp_t: "Expediaで予約する",
-      exp_d: "240件以上のレビュー · ★ 9.2 / 10 ワンダフル。予約は即時確定。",
-      exp_btn: "ExpediaでDG HOUSEを開く",
+      book_sum: "予約手数料なしの直接予約 — 日付と人数を選ぶと料金がすぐに計算され、WhatsApp・メール・KakaoTalk・LINE・WeChat で予約内容をそのまま送れます。",
+      bk_kicker: "直接予約",
+      bk_form_t: "手数料なしの直接予約",
+      bk_ci: "チェックイン",
+      bk_co: "チェックアウト",
+      bk_guests: "ご利用人数",
+      bk_name: "ご予約者名",
+      bk_name_ph: "お名前",
+      bk_contact: "連絡先（電話 / KakaoTalk / LINE / WhatsApp / メール）",
+      bk_contact_ph: "電話番号、KakaoTalk ID、メール…",
+      bk_notes: "ご要望（任意）",
+      bk_notes_ph: "例：駐車、荷物預かり、遅めのチェックイン",
+      bk_calc_lbl: "料金シミュレーション",
+      bk_calc_hint: "チェックイン・チェックアウト日を選ぶと料金が表示されます。",
+      bk_rate_note: "2名まで：日〜木 60,000・金 100,000・土 150,000 ウォン / 1泊。3人目から1名1泊 +30,000 ウォン（最大6名）。",
+      bk_peak_note: "繁忙期・祝日の料金は異なる場合があり、個別にご案内します。",
+      bk_extra_row: "追加人数 · {g} × {n}",
+      bk_total: "予想合計",
+      bk_sum_lbl: "予約内容（リアルタイム表示）",
+      bk_copy: "予約内容をコピー",
+      bk_copied: "予約内容をコピーしました！",
+      bk_copy_fail: "上の予約内容を長押ししてコピーしてください。",
+      bk_wa: "WhatsApp で送信",
+      bk_mail: "メールで送信",
+      bk_send_t: "予約リクエストを送る",
+      mail_subject: "DG HOUSE 直接予約リクエスト",
+      sum_title: "[DG HOUSE 直接予約リクエスト]",
+      sum_contact: "連絡先",
+      pay_lbl: "お支払い",
+      pay_bank: "新韓銀行",
+      pay_holder: "名義：이재용",
+      pay_note: "空室を確認後、上記口座またはKakaoPayでお支払いください。お部屋とドアコードをご案内します。",
       map_btn: "地図で見る",
       addr_lbl: "住所",
       addr_val: "大邱広域市中区達句伐大路2094 大邱メディスクエア クラシア",
@@ -1007,6 +1213,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       wx_btn: "WeChatを開く",
       copy: "コピー",
       copied: "コピーしました",
+      copy_fail: "長押ししてコピーしてください。",
       ci_lbl: "チェックイン",
       ci_val: "15:00 – 24:00",
       co_lbl: "チェックアウト",
@@ -1015,14 +1222,14 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       foot_line: "高層階のブティック・メゾネット · 韓国 大邱 中区",
       bgm_on: "BGM オン — タップでオフ",
       bgm_off: "BGM オフ — タップでオン",
-      cta_book: "予約",
+      cta_book: "直接予約",
       cta_chat: "メッセージ"
     },
 
     ko: {
       hero_eyebrow: "부티크 시티 스테이 · 대구",
       hero_sub: "고층 햇살 가득한 복층 스위트 — 반월당역에서 1분.",
-      hero_rating: "Wonderful · 익스피디아 리뷰 240+",
+      hero_rating: "Wonderful · 게스트 리뷰 240+",
       badge_station: "반월당역 21번 출구 1분",
       badge_duplex: "복층 · 퀸침대 2개",
       badge_wifi: "무료 Wi-Fi",
@@ -1082,11 +1289,38 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
 
       book_eyebrow: "예약",
       book_title: "예약하기",
-      book_sum: "익스피디아에서는 바로 확정, 또는 직접 메시지를 주세요 — 카카오톡, LINE, WhatsApp, WeChat 모두 대표 관리자에게 닿습니다.",
-      exp_kicker: "바로 예약",
-      exp_t: "익스피디아에서 예약",
-      exp_d: "리뷰 240+ · ★ 9.2 / 10 Wonderful. 예약 즉시 확정.",
-      exp_btn: "익스피디아에서 DG HOUSE 열기",
+      book_sum: "수수료 없는 직접 예약 — 날짜와 인원을 고르면 요금이 바로 계산되고, 입력한 내용으로 WhatsApp·이메일·카카오톡·LINE·WeChat 예약 문의를 바로 보낼 수 있습니다.",
+      bk_kicker: "직접 예약",
+      bk_form_t: "수수료 없이 직접 예약하세요",
+      bk_ci: "체크인",
+      bk_co: "체크아웃",
+      bk_guests: "인원",
+      bk_name: "예약자 성함",
+      bk_name_ph: "성함",
+      bk_contact: "연락처 (전화 / 카카오톡 / LINE / WhatsApp / 이메일)",
+      bk_contact_ph: "전화번호, 카카오톡 ID, 이메일…",
+      bk_notes: "요청사항 (선택)",
+      bk_notes_ph: "예: 주차, 짐 보관, 늦은 체크인",
+      bk_calc_lbl: "요금 계산",
+      bk_calc_hint: "체크인·체크아웃 날짜를 선택하면 예상 요금이 표시됩니다.",
+      bk_rate_note: "2인 기준 · 일~목 60,000원 · 금 100,000원 · 토 150,000원 / 1박 · 3인부터 1인당 +30,000원 (최대 6인)",
+      bk_peak_note: "성수기·공휴일 요금은 달라질 수 있어 개별 확인 후 안내드립니다.",
+      bk_extra_row: "추가 인원 · {g} × {n}",
+      bk_total: "예상 합계",
+      bk_sum_lbl: "예약 요약 (실시간 미리보기)",
+      bk_copy: "예약 요약 복사",
+      bk_copied: "예약 요약을 복사했습니다!",
+      bk_copy_fail: "위 예약 요약을 길게 눌러 복사해 주세요.",
+      bk_wa: "WhatsApp으로 보내기",
+      bk_mail: "이메일로 보내기",
+      bk_send_t: "예약 문의 보내기",
+      mail_subject: "DG HOUSE 직접 예약 신청",
+      sum_title: "[DG HOUSE 직접 예약 신청]",
+      sum_contact: "연락처",
+      pay_lbl: "입금 안내",
+      pay_bank: "신한은행",
+      pay_holder: "예금주: 이재용",
+      pay_note: "예약 가능 여부를 확인한 뒤 위 계좌 또는 카카오페이로 입금해 주시면 호실과 도어 비밀번호를 안내드립니다.",
       map_btn: "지도에서 보기",
       addr_lbl: "주소",
       addr_val: "대구 중구 달구벌대로 2094",
@@ -1102,6 +1336,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       wx_btn: "위챗 열기",
       copy: "복사",
       copied: "복사됨",
+      copy_fail: "길게 눌러 복사해 주세요.",
       ci_lbl: "체크인",
       ci_val: "15:00 – 24:00",
       co_lbl: "체크아웃",
@@ -1110,7 +1345,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       foot_line: "고층 부티크 복층 숙소 · 대구 중구",
       bgm_on: "배경음악 켜짐 — 누르면 꺼집니다",
       bgm_off: "배경음악 꺼짐 — 누르면 켜집니다",
-      cta_book: "예약",
+      cta_book: "직접 예약",
       cta_chat: "문의하기"
     }
   };
@@ -1135,6 +1370,13 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
       var k = nodes[i].getAttribute("data-i18n");
       var v = dict[k] != null ? dict[k] : I18N.en[k];
       if(v != null) nodes[i].textContent = v;
+    }
+
+    var phs = document.querySelectorAll("[data-i18n-ph]");
+    for(var q=0;q<phs.length;q++){
+      var pk = phs[q].getAttribute("data-i18n-ph");
+      var pv = dict[pk] != null ? dict[pk] : I18N.en[pk];
+      if(pv != null) phs[q].setAttribute("placeholder", pv);
     }
 
     // gallery alts
@@ -1163,6 +1405,7 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
     } catch(e) {
       try { window.location.hash = "lang=" + code; } catch(e2) {}
     }
+    if(typeof bkRender === "function") bkRender();
   }
 
   /* ---------- language buttons ---------- */
@@ -1404,6 +1647,240 @@ html[data-lang="ko"] [data-only-lang="ko"]{display:flex!important}
     for(var r=0;r<rv.length;r++) io.observe(rv[r]);
   } else {
     for(var s=0;s<rv.length;s++) rv[s].classList.add("in");
+  }
+
+  /* ---------- direct booking form ---------- */
+  var BK_RATE = { wd: 60000, fri: 100000, sat: 150000 };
+  var BK_EXTRA = 30000;
+  var BK_WD = {
+    en: ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],
+    zh: ["日","一","二","三","四","五","六"],
+    ja: ["日","月","火","水","木","金","土"],
+    ko: ["일","월","화","수","목","금","토"]
+  };
+  var bkForm = document.getElementById("bookingForm");
+  var bkIn = document.getElementById("bkCheckin");
+  var bkOut = document.getElementById("bkCheckout");
+  var bkGuests = document.getElementById("bkGuests");
+  var bkName = document.getElementById("bkName");
+  var bkContact = document.getElementById("bkContact");
+  var bkNotes = document.getElementById("bkNotes");
+  var bkSummary = document.getElementById("bkSummary");
+  var bkBreakdown = document.getElementById("bkBreakdown");
+  var bkHint = document.getElementById("bkCalcHint");
+  var bkTotalRow = document.getElementById("bkTotalRow");
+  var bkTotal = document.getElementById("bkTotal");
+  var bkTotalLbl = document.getElementById("bkTotalLbl");
+  var bkCalcNights = document.getElementById("bkCalcNights");
+  var bkCopyStatus = document.getElementById("bkCopyStatus");
+  var acctStatus = document.getElementById("acctStatus");
+  var acctText = document.getElementById("acctText");
+  var bkCopyTimer = null;
+
+  function bkPad(n){ return (n < 10 ? "0" : "") + n; }
+  function bkParse(v){
+    if(!v) return null;
+    var p = String(v).split("-");
+    if(p.length !== 3) return null;
+    var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    if(isNaN(d.getTime())) return null;
+    return d;
+  }
+  function bkAddDays(d, n){ return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  function bkISO(d){ return d.getFullYear() + "-" + bkPad(d.getMonth() + 1) + "-" + bkPad(d.getDate()); }
+  function bkShort(d){ return (d.getMonth() + 1) + "/" + d.getDate(); }
+  function bkNum(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function bkMoney(n){ return state.lang === "ko" ? bkNum(n) + "원" : "KRW " + bkNum(n); }
+  function bkDateLabel(d){ var wd = BK_WD[state.lang] || BK_WD.en; return bkISO(d) + " (" + wd[d.getDay()] + ")"; }
+  function bkGuestsLabel(n){
+    if(state.lang === "ko") return n + "명";
+    if(state.lang === "zh") return n + " 位";
+    if(state.lang === "ja") return n + "名";
+    return n + (n === 1 ? " guest" : " guests");
+  }
+  function bkNightsLabel(n){
+    if(state.lang === "ko") return n + "박";
+    if(state.lang === "zh") return n + " 晚";
+    if(state.lang === "ja") return n + "泊";
+    return n + (n === 1 ? " night" : " nights");
+  }
+  function bkNightRate(d){
+    var w = d.getDay();
+    if(w === 6) return BK_RATE.sat;
+    if(w === 5) return BK_RATE.fri;
+    return BK_RATE.wd;
+  }
+  function bkCompute(){
+    var ci = bkParse(bkIn ? bkIn.value : "");
+    var co = bkParse(bkOut ? bkOut.value : "");
+    var guests = bkGuests ? parseInt(bkGuests.value, 10) : 2;
+    if(!guests || guests < 1) guests = 1;
+    if(guests > 6) guests = 6;
+    if(ci && co && co.getTime() <= ci.getTime()) co = bkAddDays(ci, 1);
+    if(!ci || !co) return { ok:false, ci:ci, co:co, guests:guests };
+    var nights = Math.round((co.getTime() - ci.getTime()) / 86400000);
+    var rows = [], roomTotal = 0, i;
+    for(i = 0; i < nights; i++){
+      var d = bkAddDays(ci, i);
+      var rate = bkNightRate(d);
+      rows.push({ date:d, wd:d.getDay(), rate:rate });
+      roomTotal += rate;
+    }
+    var extraGuests = Math.max(0, guests - 2);
+    var extraTotal = extraGuests * BK_EXTRA * nights;
+    return { ok:true, ci:ci, co:co, nights:nights, guests:guests, rows:rows, roomTotal:roomTotal, extraGuests:extraGuests, extraTotal:extraTotal, total:roomTotal + extraTotal };
+  }
+  function bkBuildSummary(c){
+    var lines = [];
+    lines.push(t("sum_title"));
+    lines.push(t("bk_ci") + ": " + (c.ci ? bkDateLabel(c.ci) : "-"));
+    lines.push(t("bk_co") + ": " + (c.co ? bkDateLabel(c.co) : "-") + (c.ok ? " · " + bkNightsLabel(c.nights) : ""));
+    lines.push(t("bk_guests") + ": " + bkGuestsLabel(c.guests));
+    lines.push(t("bk_name") + ": " + ((bkName && bkName.value.trim()) || "-"));
+    lines.push(t("sum_contact") + ": " + ((bkContact && bkContact.value.trim()) || "-"));
+    var notes = bkNotes ? bkNotes.value.trim() : "";
+    if(notes) lines.push(t("bk_notes") + ": " + notes);
+    if(c.ok) lines.push(t("bk_total") + ": " + bkMoney(c.total));
+    lines.push("— DG HOUSE · https://ljy23352-wq.github.io/DG-HOUSE/");
+    return lines.join("\n");
+  }
+  function bkApplyLinks(text){
+    var wa = document.querySelectorAll("[data-bk-wa]");
+    var waURL = "https://wa.me/821051445194?text=" + encodeURIComponent(text);
+    for(var i = 0; i < wa.length; i++) wa[i].setAttribute("href", waURL);
+    var em = document.querySelectorAll("[data-bk-mail]");
+    var emURL = "mailto:ljy2335@naver.com?subject=" + encodeURIComponent(t("mail_subject")) + "&body=" + encodeURIComponent(text);
+    for(var j = 0; j < em.length; j++) em[j].setAttribute("href", emURL);
+  }
+  function bkRender(){
+    if(!bkForm) return;
+    if(bkGuests){
+      var opts = bkGuests.options;
+      for(var o = 0; o < opts.length; o++){
+        var gv = parseInt(opts[o].value, 10);
+        if(gv) opts[o].textContent = bkGuestsLabel(gv);
+      }
+    }
+    var c = bkCompute();
+    if(c.ok && bkOut){
+      if(bkOut.value !== bkISO(c.co)) bkOut.value = bkISO(c.co);
+      bkOut.min = bkISO(bkAddDays(c.ci, 1));
+    }
+    while(bkBreakdown && bkBreakdown.firstChild) bkBreakdown.removeChild(bkBreakdown.firstChild);
+    if(!c.ok){
+      if(bkHint) bkHint.style.display = "";
+      if(bkTotalRow) bkTotalRow.style.display = "none";
+      if(bkCalcNights) bkCalcNights.textContent = "";
+    } else {
+      if(bkHint){ bkHint.style.display = "none"; bkHint.classList.remove("warn"); }
+      if(bkTotalRow) bkTotalRow.style.display = "flex";
+      var wd = BK_WD[state.lang] || BK_WD.en;
+      for(var i = 0; i < c.rows.length; i++){
+        var r = c.rows[i];
+        var row = document.createElement("div");
+        row.className = "calc-row";
+        var a = document.createElement("span");
+        a.textContent = bkShort(r.date) + " (" + wd[r.wd] + ")";
+        var b = document.createElement("span");
+        b.textContent = bkMoney(r.rate);
+        row.appendChild(a); row.appendChild(b);
+        bkBreakdown.appendChild(row);
+      }
+      if(c.extraGuests > 0){
+        var er = document.createElement("div");
+        er.className = "calc-row calc-extra";
+        var ea = document.createElement("span");
+        ea.textContent = t("bk_extra_row").replace("{g}", bkGuestsLabel(c.extraGuests)).replace("{n}", bkNightsLabel(c.nights));
+        var eb = document.createElement("span");
+        eb.textContent = "+" + bkMoney(c.extraTotal);
+        er.appendChild(ea); er.appendChild(eb);
+        bkBreakdown.appendChild(er);
+      }
+      if(bkTotal) bkTotal.textContent = bkMoney(c.total);
+      if(bkTotalLbl) bkTotalLbl.textContent = t("bk_total") + " · " + bkNightsLabel(c.nights);
+      if(bkCalcNights) bkCalcNights.textContent = bkNightsLabel(c.nights);
+    }
+    var text = bkBuildSummary(c);
+    if(bkSummary) bkSummary.textContent = text;
+    bkApplyLinks(text);
+  }
+  function bkCopyText(text, statusEl, okMsg, failMsg, selectEl){
+    function report(ok){
+      if(!statusEl) return;
+      statusEl.textContent = ok ? okMsg : failMsg;
+      clearTimeout(bkCopyTimer);
+      bkCopyTimer = setTimeout(function(){ statusEl.textContent = ""; }, 2600);
+    }
+    function fallback(){
+      var ok = false;
+      try{
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed"; ta.style.top = "0"; ta.style.left = "0";
+        ta.style.opacity = "0"; ta.style.fontSize = "16px";
+        document.body.appendChild(ta);
+        ta.focus(); ta.select();
+        try{ ta.setSelectionRange(0, text.length); }catch(e){}
+        ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+      }catch(e){ ok = false; }
+      if(ok){ report(true); return; }
+      try{
+        if(selectEl){
+          var rng = document.createRange();
+          rng.selectNodeContents(selectEl);
+          var sel = window.getSelection();
+          sel.removeAllRanges(); sel.addRange(rng);
+        }
+      }catch(e2){}
+      report(false);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{
+        navigator.clipboard.writeText(text).then(function(){ report(true); }, fallback);
+      }catch(e){ fallback(); }
+    } else {
+      fallback();
+    }
+  }
+
+  if(bkForm){
+    bkForm.addEventListener("input", bkRender);
+    bkForm.addEventListener("change", function(e){
+      if(e.target === bkIn){
+        var ci = bkParse(bkIn.value);
+        if(ci && !bkParse(bkOut ? bkOut.value : "")) bkOut.value = bkISO(bkAddDays(ci, 1));
+      }
+      bkRender();
+    });
+
+    var bkCopyBtn = document.getElementById("bkCopy");
+    if(bkCopyBtn) bkCopyBtn.addEventListener("click", function(){
+      bkCopyText(bkSummary ? bkSummary.textContent : "", bkCopyStatus, t("bk_copied"), t("bk_copy_fail"), bkSummary);
+    });
+
+    var acctBtn = document.getElementById("acctCopy");
+    if(acctBtn) acctBtn.addEventListener("click", function(){
+      bkCopyText("신한은행 110-425-528003 이재용", acctStatus, t("copied"), t("copy_fail"), acctText);
+    });
+
+    var sendLinks = document.querySelectorAll("[data-bk-wa],[data-bk-mail]");
+    for(var sl = 0; sl < sendLinks.length; sl++){
+      sendLinks[sl].addEventListener("click", function(e){
+        var c = bkCompute();
+        if(!c.ok){
+          e.preventDefault();
+          if(bkHint){
+            bkHint.style.display = "";
+            bkHint.classList.add("warn");
+            try{ bkHint.scrollIntoView({ block: "center", behavior: "smooth" }); }catch(err){}
+          }
+          if(bkIn){ try{ bkIn.focus(); }catch(err2){} }
+        }
+      });
+    }
+    bkRender();
   }
 
   /* ---------- start ---------- */
